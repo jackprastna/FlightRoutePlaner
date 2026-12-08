@@ -31,6 +31,10 @@ class FlightGraph:
     def get_neighbors(self, code):     # O(1) + salinan O(deg)
         return list(self._adj.get(code, []))
 
+    def edges(self):
+        """Daftar penerbangan unik sebagai tuple (a, b) terurut abjad."""
+        return sorted(tuple(sorted(e)) for e in self._edges)
+
     def vertices(self):
         return list(self._adj)
 

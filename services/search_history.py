@@ -9,6 +9,9 @@ class SearchHistory:
     def append(self, record):          # O(1)
         self._list.append(record)
 
+    def records(self):                 # O(n)
+        return self._list.to_list()
+
     def lines(self):                   # O(n)
         return [f"{i}. [{r.timestamp}] [{r.method}] {r.origin} -> "
                 f"{r.destination} : {r.summary()}"
