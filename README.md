@@ -6,12 +6,6 @@ Program Python untuk mencari rute penerbangan antarbandara dengan **transit pali
 
 > Seluruh data bandara dan rute adalah **simulasi/fiktif**, bukan jadwal penerbangan aktual.
 
-| Anggota | Tanggung jawab |
-| --- | --- |
-| Zayyan Bagas Fibriyan | Data bandara, Dictionary, Array List, Set, validasi kode |
-| Rifhan | Graph adjacency list, Queue, BFS, rute minimum transit |
-| Syamil | Stack, DFS alternatif, Single Linked List riwayat, laporan hasil |
-
 ---
 
 ## Fitur
